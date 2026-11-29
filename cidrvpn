@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #profile-title: Мобильная Cвязь
 #announce: Внимание! Всегда проверяйте каждый конфиг, часто пишет н/д на рабочих серверах.
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=edge#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=ios#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=safari#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
