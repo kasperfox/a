@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #profile-title: Мобильная Cвязь
 #announce: Внимание! Всегда проверяйте каждый конфиг, часто пишет н/д на рабочих серверах.
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@79.137.174.211:443?security=tls&flow=xtls-rprx-vision&sni=app.streamru29.net&fp=android#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20%5B%2ACIDR%5D%20VK
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@79.137.174.211:443?security=tls&flow=xtls-rprx-vision&sni=app.streamru29.net&fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20%5B%2ACIDR%5D%20VK
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20%5B%2ACIDR%5D%20VK
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@79.137.174.211:443?security=tls&flow=xtls-rprx-vision&sni=app.streamru29.net&fp=qq#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
@@ -10,6 +11,3 @@ vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=n
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=edge#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=ios#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=safari#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
-vless://1962ec0b-becc-418b-ada4-b459738e909a@sub-edge-18-1g.whitenw.net:10458?encryption=none&type=xhttp&security=reality&sni=max.ru&pbk=NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E&sid=67ca97db5f330f5f&path=%2FaFlS06iNEzhdEdIa&host=sub-edge-18-1g.whitenw.net&mode=auto&fp=randomized#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
-vless://1962ec0b-becc-418b-ada4-b459738e909a@sub-edge-18-1g.whitenw.net:10458?encryption=none&type=xhttp&security=reality&sni=max.ru&pbk=NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E&sid=67ca97db5f330f5f&path=%2FaFlS06iNEzhdEdIa&host=sub-edge-18-1g.whitenw.net&mode=auto&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
-vless://1962ec0b-becc-418b-ada4-b459738e909a@sub-edge-18-1g.whitenw.net:10458?encryption=none&type=xhttp&security=reality&sni=max.ru&pbk=NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E&sid=67ca97db5f330f5f&path=%2FaFlS06iNEzhdEdIa&host=sub-edge-18-1g.whitenw.net&mode=auto&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
